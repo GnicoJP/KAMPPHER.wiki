@@ -56,3 +56,5 @@ BitBucketリンク（Mercurial）:リンク切れ
 アドレス空間は1bit． <- MSB LSB ->  
 base[0] = {Parition2Start, Partition1Start}  
 base[1] = {Parition4Start, Partition3Start}  
+
+*COPYRIGHT (C) Go Suzuki 2019-2020*
