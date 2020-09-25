@@ -52,6 +52,7 @@ BitBucketリンク（Mercurial）:リンク切れ
 - input io.Partition3Start [31:0] : 3つめのパーティションの開始アドレス  
 - input io.Partition4Start [31:0] : 4つめのパーティションの開始アドレス  
 - inout io.Avalon : Avalon-MMのシグナル．  
+
 アドレス空間は1bit． <- MSB LSB ->  
 base[0] = {Parition2Start, Partition1Start}  
 base[1] = {Parition4Start, Partition3Start}  
